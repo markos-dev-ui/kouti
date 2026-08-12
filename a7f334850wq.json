@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-05-24",
+  "version": 3,
+  "updated": "2026-08-12",
   "settings": {
     "max_bitrate_mbps": 4
   },
@@ -28,19 +28,13 @@
           "url": "https://ert-live.siliconweb.com/bpk-tv/ERT3/default/playlist.m3u8"
         },
         {
-          "id": "ert_news",
+          "id": "ertnews",
           "name": "ERT News",
           "logo": "https://i.imgur.com/XwLTzaF.jpg",
           "url": "https://ert-live.siliconweb.com/bpk-tv/ERTNews/default/playlist.m3u8"
         },
         {
-          "id": "ert_cosmos",
-          "name": "ERT Cosmos",
-          "logo": "https://i.imgur.com/XwLTzaF.jpg",
-          "url": "https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/ERTCosmos/default/index.m3u8"
-        },
-        {
-          "id": "vouli_tv",
+          "id": "voulitv",
           "name": "Vouli TV",
           "logo": "https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png",
           "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
@@ -52,43 +46,43 @@
           "url": "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8"
         },
         {
-          "id": "alpha_tv",
+          "id": "alpha",
           "name": "Alpha TV",
           "logo": "https://i.imgur.com/utv0rWj.png",
           "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8"
         },
         {
-          "id": "skai_tv",
-          "name": "Skai TV",
+          "id": "skai",
+          "name": "SKAI 1",
           "logo": "https://i.imgur.com/BXmta4G.png",
           "url": "https://skai-live.siliconweb.com/media/cambria4/index.m3u8"
         },
         {
           "id": "skai_gr",
-          "name": "Skai GR",
+          "name": "SKAI 2",
           "logo": "https://i.imgur.com/BXmta4G.png",
           "url": "https://skai-live-gr.siliconweb.com/media/cambria4/index.m3u8"
         },
         {
-          "id": "star_channel",
+          "id": "star",
           "name": "Star Channel",
           "logo": "https://i.imgur.com/zGpwulO.png",
           "url": "https://livestar.siliconweb.com/media/star4/star4.m3u8"
         },
         {
-          "id": "star_international",
+          "id": "star_int",
           "name": "Star International",
           "logo": "https://i.imgur.com/zGpwulO.png",
           "url": "https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8"
         },
         {
-          "id": "open_beyond",
+          "id": "open",
           "name": "Open Beyond",
           "logo": "https://i.imgur.com/72GOh2Z.png",
           "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
         },
         {
-          "id": "makedonia_tv",
+          "id": "makedonia",
           "name": "Makedonia TV",
           "logo": "https://i.imgur.com/55NSQ50.png",
           "url": "https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8"
@@ -100,232 +94,76 @@
           "url": "https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8"
         },
         {
-          "id": "mega_tv_news",
-          "name": "Mega TV News",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/gema-sew.jpg",
-          "url": "https://streamcdnh15-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
-        },
-        {
-          "id": "kontra_tv",
+          "id": "kontra",
           "name": "Kontra TV",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/konlo.png",
           "url": "https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8"
         },
         {
-          "id": "epsilon_tv",
+          "id": "etv",
           "name": "Epsilon TV",
           "logo": "https://i.imgur.com/WQiBFmo.png",
           "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8"
         },
         {
-          "id": "one_tv",
+          "id": "one",
           "name": "One TV",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/och.png",
           "url": "http://push-int.siliconweb.com/one/stream/playlist.m3u8"
         },
         {
-          "id": "blue_sky",
+          "id": "bluesky",
           "name": "Blue Sky",
           "logo": "https://i.imgur.com/Lj3W875.png",
           "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8"
         },
         {
-          "id": "corfu_tv",
+          "id": "epirus",
+          "name": "Ήπειρος TV",
+          "logo": "",
+          "url": "https://storemusic.top:59512/epirus1cpu.webm"
+        },
+        {
+          "id": "corfu",
           "name": "Corfu TV",
           "logo": "https://i.imgur.com/HME7kNk.png",
           "url": "https://itv.streams.ovh/corfuchannel/corfuchannel/playlist.m3u8"
         },
         {
-          "id": "art_tv",
+          "id": "art",
           "name": "ART TV",
           "logo": "https://i.imgur.com/dYI1TUb.png",
           "url": "https://p1.dos.pm/arttv"
         },
         {
-          "id": "cinema_classics",
+          "id": "cinemac",
           "name": "Cinema Classics",
           "logo": "https://i.imgur.com/STyrob9.jpg",
           "url": "https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8"
         },
         {
-          "id": "netmax_tv",
+          "id": "netmax",
           "name": "Netmax TV",
           "logo": "https://i.imgur.com/dLvRD4k.png",
           "url": "https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8"
         },
         {
-          "id": "star_hd",
-          "name": "STAR HD",
-          "logo": "https://i.imgur.com/zGpwulO.png",
-          "url": "https://livestar.siliconweb.com/starvod/star4/star4.m3u8"
-        },
-        {
-          "id": "naftemporikh_tv",
-          "name": "NAFTEMPORIKH TV",
-          "logo": "https://i.imgur.com/n7sroRH.png",
-          "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
-        },
-        {
-          "id": "action_24",
-          "name": "ACTION 24",
-          "logo": "https://i.imgur.com/hNvAHzt.jpg",
-          "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8"
-        },
-        {
-          "id": "alert",
-          "name": "ALERT",
-          "logo": "https://i.imgur.com/2kVsZlv.png",
-          "url": "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8"
-        },
-        {
-          "id": "4e",
-          "name": "4E",
-          "logo": "https://i.imgur.com/6IhEVAt.png",
-          "url": "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8"
-        },
-        {
-          "id": "ionian_channel",
-          "name": "IONIAN CHANNEL",
+          "id": "groovy",
+          "name": "Groovy TV",
           "logo": "",
-          "url": "https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8"
+          "url": "https://web.onair-radio.eu/groovytv/groovytv/master.m3u8"
         },
         {
-          "id": "vergina_tv",
-          "name": "VERGINA TV",
+          "id": "dipolo",
+          "name": "Dipolo TV",
           "logo": "",
-          "url": "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+          "url": "https://channel.streams.ovh:8081/dipolotv/index.m3u8"
         },
         {
-          "id": "krhth_tv",
-          "name": "KRHTH TV",
-          "logo": "https://i.imgur.com/ojwSJ6l.png",
-          "url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
-        },
-        {
-          "id": "nea_tv",
-          "name": "NEA TV",
-          "logo": "https://i.imgur.com/YgBEKIy.png",
-          "url": "https://live.neatv.gr:8888/hls/neatv.m3u8"
-        },
-        {
-          "id": "tele_krhth",
-          "name": "TELE KRHTH",
-          "logo": "https://i.imgur.com/gEEjH6V.jpg",
-          "url": "https://neon.streams.gr:8081/telekriti/index.m3u8"
-        },
-        {
-          "id": "best_tv",
-          "name": "BEST TV",
-          "logo": "https://i.imgur.com/sf4Twdk.png",
-          "url": "https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8"
-        },
-        {
-          "id": "start_tv",
-          "name": "START TV",
-          "logo": "https://i.imgur.com/wPw9Qzd.png",
-          "url": "https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8"
-        },
-        {
-          "id": "trt_tv",
-          "name": "TRT TV",
-          "logo": "https://i.imgur.com/7HkMP0U.png",
-          "url": "https://av.hellasnet.tv/rst/trt/index.m3u8"
-        },
-        {
-          "id": "ena_channel",
-          "name": "ENA CHANNEL",
-          "logo": "https://i.imgur.com/Pu8TugK.png",
-          "url": "https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8"
-        },
-        {
-          "id": "delta_tv",
-          "name": "DELTA TV",
-          "logo": "https://i.imgur.com/InMKPny.png",
-          "url": "http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8"
-        },
-        {
-          "id": "axelwos_tv",
-          "name": "AXELWOS TV",
-          "logo": "https://i.imgur.com/FmUun0P.png",
-          "url": "https://acheloostv.streamings.gr/live/stream/index.m3u8"
-        },
-        {
-          "id": "alfa",
-          "name": "ALFA",
-          "logo": "https://i.imgur.com/HeqjCJC.png",
-          "url": "https://av.hellasnet.tv/rst/alf/index.m3u8"
-        },
-        {
-          "id": "syros_tv1",
-          "name": "SYROS TV1",
-          "logo": "https://i.imgur.com/A9o9LcG.png",
-          "url": "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8"
-        },
-        {
-          "id": "zougla_tv",
-          "name": "ZOUGLA TV",
-          "logo": "https://i.imgur.com/AmW9d6H.jpg",
-          "url": "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
-        },
-        {
-          "id": "star_b_e",
-          "name": "STAR B.E.",
+          "id": "diavata",
+          "name": "Diavata TV",
           "logo": "",
-          "url": "https://gra1.crystalweb.net:1936/star/star/playlist.m3u8"
-        },
-        {
-          "id": "star_k_e",
-          "name": "STAR K.E.",
-          "logo": "https://i.imgur.com/kI5EYvR.png",
-          "url": "http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
-        },
-        {
-          "id": "opap_tv",
-          "name": "OPAP TV",
-          "logo": "",
-          "url": "https://ns5.vermantiagaming.com/opap/livesports/playlist.m3u8"
-        }
-      ]
-    },
-    {
-      "id": "cy",
-      "title": "🇨🇾 Κύπρος",
-      "channels": [
-        {
-          "id": "ant1_ku_ou",
-          "name": "ANT1 Κύπρου",
-          "logo": "https://i.imgur.com/Cdsorf6.png",
-          "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
-        },
-        {
-          "id": "rik_sat_cy",
-          "name": "RIK SAT CY",
-          "logo": "https://i.imgur.com/ujQHWGy.png",
-          "url": "http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
-        },
-        {
-          "id": "sigma",
-          "name": "SIGMA",
-          "logo": "https://i.imgur.com/uAIsqsP.png",
-          "url": "https://ottstream.iptv.prime-tel.net/streaming-web/SigmaLive/playlist.m3u8"
-        },
-        {
-          "id": "omega_cy",
-          "name": "OMEGA CY",
-          "logo": "https://i.imgur.com/Np7xLfk.png",
-          "url": "https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8"
-        },
-        {
-          "id": "vergina_tv_cy",
-          "name": "VERGINA TV CY",
-          "logo": "",
-          "url": "https://verginanews.gr:8443/hls_live/stream2.m3u8"
-        },
-        {
-          "id": "faros_tv_cy",
-          "name": "FAROS TV CY",
-          "logo": "https://i.imgur.com/v0mW64M.png",
-          "url": "https://s1.cystream.net/live/faros1/playlist.m3u8"
+          "url": "https://live20.bozztv.com/giatv/giatv-diavatatvonline/diavatatvonline/playlist.m3u8"
         }
       ]
     },
@@ -340,7 +178,7 @@
           "url": "https://deb20stream.duckdns.org/signed/stream.m3u8"
         },
         {
-          "id": "a2_cnn",
+          "id": "a2cnn",
           "name": "A2 CNN",
           "logo": "https://i.imgur.com/TgO3Lzi.png",
           "url": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
@@ -352,25 +190,25 @@
           "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8"
         },
         {
-          "id": "ora_news",
+          "id": "oranews",
           "name": "Ora News",
           "logo": "https://i.imgur.com/ILZY5bJ.png",
           "url": "https://live1.mediadesk.al/oranews.m3u8"
         },
         {
-          "id": "syri_tv",
+          "id": "syri",
           "name": "Syri TV",
           "logo": "https://i.imgur.com/4zVyj1M.png",
           "url": "https://stream.syritv.al/live/syritv/playlist.m3u8"
         },
         {
-          "id": "vizion_plus",
+          "id": "vizionplus",
           "name": "Vizion Plus",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/vplo.png",
           "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8"
         },
         {
-          "id": "euronews_albania",
+          "id": "euronewsal",
           "name": "Euronews Albania",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/eunelo.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/tracks-v2a1/mono.ts.m3u8"
@@ -382,7 +220,7 @@
           "url": "https://live1.mediadesk.al/cnatvlive.m3u8"
         },
         {
-          "id": "high_tv",
+          "id": "high",
           "name": "High TV",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/hilo.png",
           "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
@@ -394,7 +232,7 @@
           "url": "https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8"
         },
         {
-          "id": "tva_news",
+          "id": "tvanews",
           "name": "TVA News",
           "logo": "https://i.imgur.com/tBAXkOW.png",
           "url": "https://live.tvanews.com/live/tvanews/playlist.m3u8"
@@ -412,40 +250,52 @@
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/tracks-v4a1/mono.ts.m3u8"
         },
         {
-          "id": "rtv_21",
+          "id": "rtv21",
           "name": "RTV 21",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/RTV_21_logo.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.ts.m3u8"
         },
         {
-          "id": "ktv_koha_vision",
+          "id": "ktv",
           "name": "KTV Koha Vision",
           "logo": "https://i.imgur.com/AJ472ot.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.ts.m3u8"
         },
         {
-          "id": "pro1_tv",
+          "id": "pro1",
           "name": "Pro1 TV",
           "logo": "https://i.imgur.com/rL2v9pM.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/nng-gki-l1j-n1z/tracks-v2a1/mono.ts.m3u8"
         },
         {
-          "id": "syri_tv_kosovo",
+          "id": "syri_ks",
           "name": "Syri TV Kosovo",
           "logo": "https://i.imgur.com/4zVyj1M.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/tracks-v2a1/mono.ts.m3u8"
         },
         {
-          "id": "arta_tv_kosovo",
+          "id": "arta_ks",
           "name": "ARTA TV Kosovo",
           "logo": "https://i.imgur.com/O1Zg5iu.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/tracks-v2a1/mono.ts.m3u8"
         },
         {
-          "id": "euronews_kosovo",
+          "id": "euronews_ks",
           "name": "Euronews Kosovo",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/eunelo.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/tracks-v2a1/mono.ts.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cy",
+      "title": "🇨🇾 Κύπρος",
+      "channels": [
+        {
+          "id": "ant1cy",
+          "name": "ANT1 Κύπρου",
+          "logo": "https://i.imgur.com/Cdsorf6.png",
+          "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
         }
       ]
     }
