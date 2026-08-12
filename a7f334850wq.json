@@ -34,9 +34,15 @@
           "url": "https://ert-live.siliconweb.com/bpk-tv/ERTNews/default/playlist.m3u8"
         },
         {
+          "id": "meganews",
+          "name": "MEGA News",
+          "logo": "https://i.imgur.com/Z3k7iA0.png",
+          "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+        },
+        {
           "id": "ertcosmos",
           "name": "ERT Cosmos",
-          "logo": "",
+          "logo": "https://i.imgur.com/Jjds4h5.png",
           "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
         },
         {
@@ -164,18 +170,6 @@
           "name": "Groovy TV",
           "logo": "https://i.imgur.com/K6Glpip.png",
           "url": "https://web.onair-radio.eu/groovytv/groovytv/master.m3u8"
-        },
-        {
-          "id": "dipolo",
-          "name": "Dipolo TV",
-          "logo": "",
-          "url": "https://channel.streams.ovh:8081/dipolotv/index.m3u8"
-        },
-        {
-          "id": "diavata",
-          "name": "Diavata TV",
-          "logo": "",
-          "url": "https://live20.bozztv.com/giatv/giatv-diavatatvonline/diavatatvonline/playlist.m3u8"
         }
       ]
     },
