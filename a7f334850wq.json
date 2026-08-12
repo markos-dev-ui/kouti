@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-08-12",
   "settings": {
     "max_bitrate_mbps": 4
@@ -32,6 +32,12 @@
           "name": "ERT News",
           "logo": "https://i.imgur.com/XwLTzaF.jpg",
           "url": "https://ert-live.siliconweb.com/bpk-tv/ERTNews/default/playlist.m3u8"
+        },
+        {
+          "id": "ertcosmos",
+          "name": "ERT Cosmos",
+          "logo": "",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
         },
         {
           "id": "voulitv",
@@ -118,9 +124,15 @@
           "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8"
         },
         {
+          "id": "naftemporiki",
+          "name": "Naftemporiki TV",
+          "logo": "https://i.imgur.com/n7sroRH.png",
+          "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
+        },
+        {
           "id": "epirus",
           "name": "Ήπειρος TV",
-          "logo": "",
+          "logo": "https://i.imgur.com/MaMJO96.png",
           "url": "https://storemusic.top:59512/epirus1cpu.webm"
         },
         {
@@ -150,7 +162,7 @@
         {
           "id": "groovy",
           "name": "Groovy TV",
-          "logo": "",
+          "logo": "https://i.imgur.com/K6Glpip.png",
           "url": "https://web.onair-radio.eu/groovytv/groovytv/master.m3u8"
         },
         {
@@ -291,6 +303,12 @@
       "id": "cy",
       "title": "🇨🇾 Κύπρος",
       "channels": [
+        {
+          "id": "riksat",
+          "name": "RIK Sat",
+          "logo": "https://i.imgur.com/ujQHWGy.png",
+          "url": "http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
+        },
         {
           "id": "ant1cy",
           "name": "ANT1 Κύπρου",
