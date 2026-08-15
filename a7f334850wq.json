@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updated": "2026-08-12",
+  "version": 6,
+  "updated": "2026-08-16",
   "settings": {
     "max_bitrate_mbps": 4
   },
@@ -10,58 +10,10 @@
       "title": "🇬🇷 Ελλάδα",
       "channels": [
         {
-          "id": "ert1",
-          "name": "ERT1",
-          "logo": "https://i.imgur.com/slE8U5m.png",
-          "url": "https://ert-live.siliconweb.com/bpk-tv/ERT1/default/playlist.m3u8"
-        },
-        {
-          "id": "ert2",
-          "name": "ERT2",
-          "logo": "https://i.imgur.com/o4BUdoL.png",
-          "url": "https://ert-live.siliconweb.com/bpk-tv/ERT2/default/playlist.m3u8"
-        },
-        {
-          "id": "ert3",
-          "name": "ERT3",
-          "logo": "https://i.imgur.com/rv4JLBO.png",
-          "url": "https://ert-live.siliconweb.com/bpk-tv/ERT3/default/playlist.m3u8"
-        },
-        {
           "id": "ertnews",
           "name": "ERT News",
           "logo": "https://i.imgur.com/XwLTzaF.jpg",
           "url": "https://ert-live.siliconweb.com/bpk-tv/ERTNews/default/playlist.m3u8"
-        },
-        {
-          "id": "meganews",
-          "name": "MEGA News",
-          "logo": "https://i.imgur.com/Z3k7iA0.png",
-          "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
-        },
-        {
-          "id": "ertcosmos",
-          "name": "ERT Cosmos",
-          "logo": "https://i.imgur.com/Jjds4h5.png",
-          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
-        },
-        {
-          "id": "voulitv",
-          "name": "Vouli TV",
-          "logo": "https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png",
-          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
-        },
-        {
-          "id": "ant1",
-          "name": "ANT1",
-          "logo": "https://i.imgur.com/V1w22Or.png",
-          "url": "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8"
-        },
-        {
-          "id": "alpha",
-          "name": "Alpha TV",
-          "logo": "https://i.imgur.com/utv0rWj.png",
-          "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8"
         },
         {
           "id": "skai",
@@ -76,6 +28,30 @@
           "url": "https://skai-live-gr.siliconweb.com/media/cambria4/index.m3u8"
         },
         {
+          "id": "ant1",
+          "name": "ANT1",
+          "logo": "https://i.imgur.com/V1w22Or.png",
+          "url": "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8"
+        },
+        {
+          "id": "alpha",
+          "name": "Alpha TV",
+          "logo": "https://i.imgur.com/utv0rWj.png",
+          "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8"
+        },
+        {
+          "id": "open",
+          "name": "Open Beyond",
+          "logo": "https://i.imgur.com/72GOh2Z.png",
+          "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
+        },
+        {
+          "id": "meganews",
+          "name": "MEGA News",
+          "logo": "https://i.imgur.com/Z3k7iA0.png",
+          "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+        },
+        {
           "id": "star",
           "name": "Star Channel",
           "logo": "https://i.imgur.com/zGpwulO.png",
@@ -88,16 +64,34 @@
           "url": "https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8"
         },
         {
-          "id": "open",
-          "name": "Open Beyond",
-          "logo": "https://i.imgur.com/72GOh2Z.png",
-          "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
-        },
-        {
           "id": "makedonia",
           "name": "Makedonia TV",
           "logo": "https://i.imgur.com/55NSQ50.png",
           "url": "https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8"
+        },
+        {
+          "id": "ert3",
+          "name": "ERT3",
+          "logo": "https://i.imgur.com/rv4JLBO.png",
+          "url": "https://ert-live.siliconweb.com/bpk-tv/ERT3/default/playlist.m3u8"
+        },
+        {
+          "id": "ertcosmos",
+          "name": "ERT Cosmos",
+          "logo": "https://i.imgur.com/Jjds4h5.png",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
+        },
+        {
+          "id": "voulitv",
+          "name": "Vouli TV",
+          "logo": "https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png",
+          "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
+        },
+        {
+          "id": "naftemporiki",
+          "name": "Naftemporiki TV",
+          "logo": "https://i.imgur.com/n7sroRH.png",
+          "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
         },
         {
           "id": "action24",
@@ -128,12 +122,6 @@
           "name": "Blue Sky",
           "logo": "https://i.imgur.com/Lj3W875.png",
           "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8"
-        },
-        {
-          "id": "naftemporiki",
-          "name": "Naftemporiki TV",
-          "logo": "https://i.imgur.com/n7sroRH.png",
-          "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
         },
         {
           "id": "epirus",
@@ -178,22 +166,28 @@
       "title": "🇦🇱 Αλβανία",
       "channels": [
         {
+          "id": "news24",
+          "name": "News24",
+          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/newbal.png",
+          "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8"
+        },
+        {
           "id": "report_tv",
           "name": "Report TV",
           "logo": "https://i.imgur.com/yuRDJYY.png",
           "url": "https://deb20stream.duckdns.org/signed/stream.m3u8"
         },
         {
+          "id": "vizionplus",
+          "name": "Vizion Plus",
+          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/vplo.png",
+          "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8"
+        },
+        {
           "id": "a2cnn",
           "name": "A2 CNN",
           "logo": "https://i.imgur.com/TgO3Lzi.png",
           "url": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
-        },
-        {
-          "id": "news24",
-          "name": "News24",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/newbal.png",
-          "url": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8"
         },
         {
           "id": "oranews",
@@ -208,12 +202,6 @@
           "url": "https://stream.syritv.al/live/syritv/playlist.m3u8"
         },
         {
-          "id": "vizionplus",
-          "name": "Vizion Plus",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/vplo.png",
-          "url": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8"
-        },
-        {
           "id": "euronewsal",
           "name": "Euronews Albania",
           "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/eunelo.png",
@@ -226,10 +214,10 @@
           "url": "https://live1.mediadesk.al/cnatvlive.m3u8"
         },
         {
-          "id": "high",
-          "name": "High TV",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/hilo.png",
-          "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
+          "id": "tvanews",
+          "name": "TVA News",
+          "logo": "https://i.imgur.com/tBAXkOW.png",
+          "url": "https://live.tvanews.com/live/tvanews/playlist.m3u8"
         },
         {
           "id": "alpo_tv",
@@ -238,10 +226,10 @@
           "url": "https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8"
         },
         {
-          "id": "tvanews",
-          "name": "TVA News",
-          "logo": "https://i.imgur.com/tBAXkOW.png",
-          "url": "https://live.tvanews.com/live/tvanews/playlist.m3u8"
+          "id": "high",
+          "name": "High TV",
+          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/hilo.png",
+          "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
         }
       ]
     },
