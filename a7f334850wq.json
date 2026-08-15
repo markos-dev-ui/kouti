@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 12,
   "updated": "2026-08-16",
   "settings": {
     "max_bitrate_mbps": 4
@@ -88,6 +88,18 @@
           "url": "https://ertflix.akamaized.net/ertlive/kids/default/playlist.m3u8"
         },
         {
+          "id": "ertsports1",
+          "name": "ERT Sports 1",
+          "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-1-gr.png",
+          "url": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports1/default/index.m3u8"
+        },
+        {
+          "id": "ertsports2",
+          "name": "ERT Sports 2",
+          "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-2-gr.png",
+          "url": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports2/default/index.m3u8"
+        },
+        {
           "id": "voulitv",
           "name": "Vouli TV",
           "logo": "https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png",
@@ -152,6 +164,12 @@
           "name": "Groovy TV",
           "logo": "https://i.imgur.com/K6Glpip.png",
           "url": "https://web.onair-radio.eu/groovytv/groovytv/master.m3u8"
+        },
+        {
+          "id": "high",
+          "name": "High TV",
+          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/hilo.png",
+          "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
         }
       ]
     },
@@ -206,12 +224,6 @@
           "name": "TVA News",
           "logo": "https://i.imgur.com/tBAXkOW.png",
           "url": "https://live.tvanews.com/live/tvanews/playlist.m3u8"
-        },
-        {
-          "id": "high",
-          "name": "High TV",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/hilo.png",
-          "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
         }
       ]
     },
@@ -278,6 +290,12 @@
           "name": "Sigma TV",
           "logo": "https://i.imgur.com/FljMxGE.png",
           "url": "http://l10.cloudskep.com/sigmatv/stv/playlist.m3u8"
+        },
+        {
+          "id": "omegatv",
+          "name": "Omega TV",
+          "logo": "",
+          "url": "https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8"
         },
         {
           "id": "faros1",
