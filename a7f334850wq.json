@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-08-16",
   "settings": {
     "max_bitrate_mbps": 4
@@ -118,18 +118,6 @@
           "url": "http://push-int.siliconweb.com/one/stream/playlist.m3u8"
         },
         {
-          "id": "bluesky",
-          "name": "Blue Sky",
-          "logo": "https://i.imgur.com/Lj3W875.png",
-          "url": "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8"
-        },
-        {
-          "id": "epirus",
-          "name": "Ήπειρος TV",
-          "logo": "https://i.imgur.com/MaMJO96.png",
-          "url": "https://storemusic.top:59512/epirus1cpu.webm"
-        },
-        {
           "id": "corfu",
           "name": "Corfu TV",
           "logo": "https://i.imgur.com/HME7kNk.png",
@@ -202,12 +190,6 @@
           "url": "https://stream.syritv.al/live/syritv/playlist.m3u8"
         },
         {
-          "id": "euronewsal",
-          "name": "Euronews Albania",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/eunelo.png",
-          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/tracks-v2a1/mono.ts.m3u8"
-        },
-        {
           "id": "cna",
           "name": "CNA",
           "logo": "https://i.imgur.com/X3ukD5t.png",
@@ -218,12 +200,6 @@
           "name": "TVA News",
           "logo": "https://i.imgur.com/tBAXkOW.png",
           "url": "https://live.tvanews.com/live/tvanews/playlist.m3u8"
-        },
-        {
-          "id": "alpo_tv",
-          "name": "ALPO TV",
-          "logo": "https://i.imgur.com/Pr4ixiA.png",
-          "url": "https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8"
         },
         {
           "id": "high",
@@ -272,12 +248,6 @@
           "name": "ARTA TV Kosovo",
           "logo": "https://i.imgur.com/O1Zg5iu.png",
           "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/tracks-v2a1/mono.ts.m3u8"
-        },
-        {
-          "id": "euronews_ks",
-          "name": "Euronews Kosovo",
-          "logo": "https://raw.githubusercontent.com/markos-dev-ui/tivara/refs/heads/main/eunelo.png",
-          "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/tracks-v2a1/mono.ts.m3u8"
         }
       ]
     },
